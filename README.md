@@ -97,7 +97,7 @@ You will need a free [Copernicus Marine Service account](https://marine.copernic
 
 **Estimated time to execute end-to-end:** about 1 h 40 min on a Colab T4 GPU runtime (excluding the first-time data downloads).
 
-**Last successfully tested:** 2026-10-14
+**Last successfully tested:** 2026-10-29
 
 ### Model Information
 
