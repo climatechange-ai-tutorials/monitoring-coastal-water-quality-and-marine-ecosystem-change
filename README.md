@@ -16,8 +16,7 @@ The tutorial puts as much weight on *evaluating* models honestly as on training 
 
 ### Authors:
 
-- anonymous for now
-[author 1 fullname], [Affiliation/Institution] , [contact email]
+- Tedi Yankov, University of Oxford (Intelligent Earth CDT), teodor.yankov@biology.ox.ac.uk
 
 Originally delivered as a tutorial at the CCAI 2026 Virtual Summer School, as part of the AI for Oceans and Marine Science module.
 
@@ -48,8 +47,8 @@ Participants should be familiar with:
 ### Tutorial walkthrough video
 
 (anonymous for now)
-➡️ [**Video URL**](url)
-**Duration:** [XX minutes]
+➡️ [https://www.loom.com/share/d724c9200bc74c04bb220a3105755a60](url)
+**Duration:** [67 minutes]
 
 ---
 
