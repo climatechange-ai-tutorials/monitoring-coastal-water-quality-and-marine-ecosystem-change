@@ -46,8 +46,7 @@ Participants should be familiar with:
 
 ### Tutorial walkthrough video
 
-➡️ [[https://www.loom.com/share/d724c9200bc74c04bb220a3105755a60](url)
-**Duration:** [67 minutes]](https://www.loom.com/share/d724c9200bc74c04bb220a3105755a60)
+➡️ https://www.loom.com/share/d724c9200bc74c04bb220a3105755a60
 
 ---
 
